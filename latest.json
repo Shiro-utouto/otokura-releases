@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "build": 21,
+  "versionName": "1.0.21",
+  "notes": "閉じているときのイヤホンの再生ボタンを設定で切り替えられるように\n\n- 設定の「再生」に「閉じているときもイヤホンの再生ボタンで再開する」を追加（最初はオフ）\n- オフなら、アプリを閉じたあとにイヤホンの再生ボタンを押しても音蔵は再生を始めない\n- 再生中・一時停止中のイヤホンの操作は今までどおり\n- 更新のあとは、アプリの中で一度再生するとイヤホンのボタンが効くようになる\n",
+  "apks": {
+    "arm64-v8a": {
+      "file": "otokura-build21-arm64-v8a.apk",
+      "size": 48843017,
+      "sha256": "f711c5e0424d93470af7dd93ef9b659104e3391b43aa942f3e4e66a387a63a74"
+    },
+    "armeabi-v7a": {
+      "file": "otokura-build21-armeabi-v7a.apk",
+      "size": 46924075,
+      "sha256": "f950ffa8fadcda2ef1e397dd080d57aef6607e78ac12fb7d27d37d190fd67035"
+    },
+    "x86_64": {
+      "file": "otokura-build21-x86_64.apk",
+      "size": 50963132,
+      "sha256": "8af1c7382f55cb5d64c5847cd325fae8a845aaca94fe3c47cbd9b9b885ed3ab9"
+    }
+  }
+}
